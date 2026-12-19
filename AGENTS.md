@@ -13,3 +13,8 @@ Préserver la provenance et ne jamais écraser les versions existantes. Document
 Les tâches SQLite sont désormais identifiées par `_ID`, jamais par leur titre. Rechercher, filtrer et trier via `domain/TaskRules.java`, maintenir `TaskArrayAdapter` avec `row.setTag(id)` pour éviter les bugs avec titres dupliqués et recyclage des vues. Lire `docs/TASK_MANAGEMENT_V2.md`, exécuter les tests Java purs, puis valider build Android réellement avant fusion. Toute future migration SQLite doit être non destructive.
 
 Le workflow `android-build.yml` doit créer un vrai APK Debug **et** publier l'artefact CI `android-todo-debug-apk`. Ne pas assimiler les tests Java purs au build Android ni l'APK compilé à un essai utilisateur réussi.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
