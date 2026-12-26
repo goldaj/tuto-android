@@ -33,3 +33,10 @@ Assistant (résumé non verbatim) : évolution de l'app Android native sans migr
 ### Confirmation de compilation Android (2026-10-29)
 
 L'exécution `:app:assembleDebug` sur Ubuntu/SDK32, après correction de `ListView.setEmptyView` et des prérequis JDK17/SDK, a **réussi** : https://github.com/goldaj/android-todo-learning-app/actions/runs/40853641095 . Le workflow est ensuite enrichi pour conserver un APK Debug en artefact de test. Aucun essai tactile réel encore réalisé.
+
+## 2026-12-26 — Contrôler le profil SDK et le lanceur du tutoriel Android
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Les huit règles Java sont préservées. Les huit vérifications de configuration détectent les marqueurs manquants. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
